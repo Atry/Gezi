@@ -17,7 +17,7 @@ Test / javaOptions += s"-Dgezi.buildRoot=${baseDirectory.value.getParentFile}"
 // serves; no class of api_3 0.15.0 references it (its classes grepped for
 // "jupyter", 2026-11-02), so it is left out rather than adding a resolver
 // that builds artifacts from GitHub.
-libraryDependencies += ("sh.almond" %% "kernel" % "0.15.0")
+libraryDependencies += ("sh.almond" %% "kernel" % "0.16.0")
   .exclude("com.github.jupyter", "jvm-repr")
 
 // The parser of the kernel's command line, as almond's own kernels have it
@@ -94,7 +94,10 @@ jupyterKernelInstall := Def.uncached {
     val launcher = temporaryDirectory / "lambdalattice-kernel.jar"
     coursier.launcher.BootstrapGenerator.generate(
       coursier.launcher.Parameters
-        .Bootstrap(launcherContent, "com.yang_bo.gezi.jupyter.kernel.LambdalatticeKernel")
+        .Bootstrap(
+          launcherContent,
+          "com.yang_bo.gezi.jupyter.kernel.LambdalatticeKernel"
+        )
         .withPreambleOpt(None),
       launcher.toPath
     )
