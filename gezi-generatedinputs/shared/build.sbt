@@ -1,5 +1,5 @@
 // Test infrastructure is also a main dependency of other projects' tests.
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6"
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7"
 
 libraryDependencies ++= Seq(
   "qa.hedgehog" %% "hedgehog-core" % "0.15.1",

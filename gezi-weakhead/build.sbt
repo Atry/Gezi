@@ -6,7 +6,7 @@ scalacOptions -= "-Xcheckinit"
 
 Test / scalacOptions -= "-Xcheckinit"
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 // Snapshots instead of hard-coded expected values (the user, 2026-10-31:
 // "好，引入snapshot4s + munit吧。不要手写硬编码的assertion。"; CONTRIBUTING.md,
