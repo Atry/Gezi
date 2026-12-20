@@ -1,6 +1,6 @@
 enablePlugins(Snapshot4sPlugin)
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 libraryDependencies += "com.siriusxm" %% "snapshot4s-munit" % "0.2.11" % Test
 
 Test / fork := true

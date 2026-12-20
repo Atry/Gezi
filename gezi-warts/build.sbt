@@ -12,7 +12,7 @@ Test / scalacOptions -= "-Xcheckinit"
 // library is cross-built for the full Scala version.
 libraryDependencies += "org.wartremover" % "wartremover" % "3.6.3" cross CrossVersion.full
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 // Snapshots instead of hard-coded expected values (CONTRIBUTING.md, "Snapshot
 // Testing with snapshot4s").

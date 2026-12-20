@@ -6,7 +6,7 @@ scalacOptions -= "-Xcheckinit"
 
 Test / scalacOptions -= "-Xcheckinit"
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 Test / fork := true
 

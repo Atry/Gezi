@@ -4,7 +4,7 @@ scalacOptions -= "-Xcheckinit"
 
 Test / scalacOptions -= "-Xcheckinit"
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 // The tests fork, and find the baseline's entry from the build's root.
 Test / fork := true
@@ -94,7 +94,10 @@ jupyterKernelInstall := Def.uncached {
     val launcher = temporaryDirectory / "lambdalattice-kernel.jar"
     coursier.launcher.BootstrapGenerator.generate(
       coursier.launcher.Parameters
-        .Bootstrap(launcherContent, "com.yang_bo.gezi.jupyter.kernel.LambdalatticeKernel")
+        .Bootstrap(
+          launcherContent,
+          "com.yang_bo.gezi.jupyter.kernel.LambdalatticeKernel"
+        )
         .withPreambleOpt(None),
       launcher.toPath
     )
